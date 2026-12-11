@@ -4,7 +4,7 @@
   <name>warehouse_interfaces</name>
   <version>0.1.0</version>
   <description>Custom message, service and action types for the warehouse_ros2_basics demo.</description>
-  <maintainer email="you@example.com">Harish</maintainer>
+  <maintainer email="harishdvs@outlook.com">Harish</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
