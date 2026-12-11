@@ -1,0 +1,13 @@
+# Drive to a named shelf. Sending shelf_id "CHARGER" also charges the robot to 100%.
+
+# Goal
+string shelf_id
+---
+# Result
+bool success
+string message
+float32 seconds_taken
+---
+# Feedback (sent ten times a second while the goal runs)
+float32 distance_remaining
+float32 battery

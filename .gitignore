@@ -1,0 +1,10 @@
+# colcon output (only appears if you build inside this folder by mistake)
+build/
+install/
+log/
+
+# editors
+.vscode/
+.idea/
+*.swp
+__pycache__/

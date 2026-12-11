@@ -1,0 +1,4 @@
+# Ask a robot for its battery level. The request is empty.
+---
+float32 percent
+bool charging
